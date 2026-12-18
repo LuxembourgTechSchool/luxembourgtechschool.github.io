@@ -5,11 +5,11 @@ date: 2026-12-10 08:00:00 +0100
 featured: false
 short_description: "A student-led project that turned three days of exploring AI in practice into a self-guided walk through Luxembourg City."
 subtitle: "A student-led project that turned three days of exploring AI in practice into a self-guided walk through Luxembourg City."
-thumbnail: /images/projects/ai-in-plain-sight/AIwalk_cover.png
+thumbnail: /images/projects/ai-in-plain-sight/AIwalk_cover.PNG
 ---
 
 
-![AI in Plain Sight project cover](/images/projects/ai-in-plain-sight/AIwalk_cover.png)
+![AI in Plain Sight project cover](/images/projects/ai-in-plain-sight/AIwalk_cover.PNG)
 
 **AI in Plain Sight** began with a three-day summer program in July 2026 and grew into an interactive map for a self-guided walk through Luxembourg City. Each stop links a familiar place to an example of how AI is currently being used. The aim is for people to slow down and think about how technology already shapes parts of daily life we rarely stop to consider.
 
